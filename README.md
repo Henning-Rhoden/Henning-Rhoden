@@ -1,6 +1,6 @@
 ### Henning Rhoden (Henne)
 
-Kleine Browser-Erweiterungen für Chrome und Brave. Alles läuft lokal: kein Konto, kein Server, keine Statistik. Lizenz GPL-3.0.
+Kleine Browser-Erweiterungen für Chrome, Brave und Edge. Alles läuft lokal: kein Konto, kein Server, keine Statistik. Lizenz GPL-3.0.
 Alle drei Erweiterungen sind noch nicht im Chrome Web Store. Die ZIP-Datei aus dem jeweiligen Release laden und in `chrome://extensions` mit dem Entwicklermodus installieren.
 
 | | |
