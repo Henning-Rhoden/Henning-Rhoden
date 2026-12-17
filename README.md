@@ -2,8 +2,6 @@
 
 Ich baue Software, die auf dem eigenen Rechner läuft: ohne Konto, ohne Server, ohne Tracking. Aktuell gibt es drei Browser-Erweiterungen für Chrome, Brave und Edge; Desktop-Anwendungen und weitere Projekte folgen. Lizenz: GPL-3.0.
 
-Die drei Erweiterungen sind noch nicht im Chrome Web Store. Lade die ZIP-Datei aus dem passenden Release und installiere sie in `chrome://extensions` mit aktiviertem Entwicklermodus.
-
 | | |
 | :---: | :--- |
 | <img src="https://raw.githubusercontent.com/Henning-Rhoden/purefeed/main/docs/lesen-dark.png" width="280" alt="PureFeed"> | [**PureFeed**](https://github.com/Henning-Rhoden/purefeed) · [Download](https://github.com/Henning-Rhoden/purefeed/releases/latest)<br>Ruhige Leseansicht für X: klare Magazinspalte, angenehme Typografie, weniger visuelles Rauschen. Deutsch und Englisch.<br><br>**EN:** Quiet reading view for X: a clean magazine layout, comfortable typography, less visual noise. German and English. |
