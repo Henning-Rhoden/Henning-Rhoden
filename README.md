@@ -1,7 +1,8 @@
 ### Henning Rhoden (Henne)
 
-Kleine Browser-Erweiterungen für Chrome, Brave und Edge. Alles läuft lokal: kein Konto, kein Server, keine Statistik. Lizenz GPL-3.0.
-Alle drei Erweiterungen sind noch nicht im Chrome Web Store. Die ZIP-Datei aus dem jeweiligen Release laden und in `chrome://extensions` mit dem Entwicklermodus installieren.
+Ich baue Software, die auf dem eigenen Rechner läuft: ohne Konto, ohne Server, ohne Tracking. Aktuell gibt es drei Browser-Erweiterungen für Chrome, Brave und Edge; Desktop-Anwendungen und weitere Projekte folgen. Lizenz: GPL-3.0.
+
+Die drei Erweiterungen sind noch nicht im Chrome Web Store. Lade die ZIP-Datei aus dem passenden Release und installiere sie in `chrome://extensions` mit aktiviertem Entwicklermodus.
 
 | | |
 | :---: | :--- |
@@ -9,6 +10,6 @@ Alle drei Erweiterungen sind noch nicht im Chrome Web Store. Die ZIP-Datei aus d
 | <img src="https://raw.githubusercontent.com/Henning-Rhoden/lesesteg/main/chrome/screenshots/de/01-inline-dark-1280x800.png" width="280" alt="Lesesteg"> | [**Lesesteg**](https://github.com/Henning-Rhoden/lesesteg) · [Download](https://github.com/Henning-Rhoden/lesesteg/releases/latest)<br>Übersetzt Webseiten auf Wunsch: ruhige Oberfläche, eigene Regeln, optionale zweite Quelle. Für Chrome und Edge. |
 | <img src="https://raw.githubusercontent.com/Henning-Rhoden/preload-plus/main/.github/social-preview.png" width="280" alt="Preload+"> | [**Preload+**](https://github.com/Henning-Rhoden/preload-plus) · [Download](https://github.com/Henning-Rhoden/preload-plus/releases/latest)<br>Mehr Puffer für den YouTube-Player in Chrome und Brave. Keine Downloads, kein Server. |
 
-**English:** Three small browser extensions for Chrome and Brave: a calm reading view for X, a translation aid, and a bigger YouTube buffer. Local only, GPL-3.0.
+**English:** Software that runs on your own computer: no account, no server, no tracking. Right now there are three browser extensions for Chrome, Brave and Edge; desktop apps and other projects will follow. GPL-3.0.
 
 Kontakt: [@Henne_Real](https://x.com/Henne_Real) auf X.
